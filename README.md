@@ -1,9 +1,12 @@
-# University of Tabriz term-program parser
+# University of Tabriz term-program parser for the Electrical and Computer Engineering Faculty
 
 Extracts the course table from University of Tabriz term-program PDFs and writes
 the requested Persian fields as a UTF-8 JSON array. It includes a CLI and a
 small animated local web UI. Report pages are detected by their table headers,
 so the first table page does not need to be page 21.
+
+(To find PDFs check ece.tabrizu.ac.ir)
+
 
 ## Features
 
