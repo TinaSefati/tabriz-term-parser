@@ -20,6 +20,18 @@ so the first table page does not need to be page 21.
 - Shows the timetable in the browser and downloads the same table as PNG or PDF.
 - Colors bachelor sessions blue, master's sessions orange, and PhD sessions green.
 
+## Screenshots
+
+### Multi-PDF parsing and teacher schedule
+
+![Tabriz Term Parser multi-PDF interface and teacher schedule](assets/screenshots/app-overview.png)
+
+### Mixed-degree timetable
+
+Bachelor courses are blue, master's courses are orange, and PhD courses are green.
+
+![Mixed bachelor, master's, and PhD teacher timetable](assets/screenshots/mixed-degree-timetable.png)
+
 ## Install
 
 ```bash
